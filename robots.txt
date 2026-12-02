@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /go
 
-Sitemap: https://snaplinkcharger.com/sitemap.xml
+Sitemap: https://www.snaplinkcharger.com/sitemap.xml
